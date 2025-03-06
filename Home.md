@@ -116,13 +116,15 @@ Models for Users with Visual Impairments](https://arxiv.org/pdf/2404.02508v1). A
 * [ChitChatGuide: Conversational Interaction Using Large
 Language Models for Assisting People with Visual
 Impairments to Explore a Shopping Mall](https://dl.acm.org/doi/pdf/10.1145/3676492). 
+* [VIALM: A Survey and Benchmark of
+Visually Impaired Assistance with Large Models](https://www.alphaxiv.org/abs/2402.01735). [alphaXiv](https://www.alphaxiv.org/).
 
 
 ***
 
 Created: 02/24/2025 Carlos Lizárraga.
 
-Updated: 02/25/2025 Carlos Lizárraga.
+Updated: 03/05/2025 Carlos Lizárraga.
 
 [DataLab](https://www.datascience.arizona.edu/education/uarizona-data-lab), Data Science Institute,
 University of Arizona. 
