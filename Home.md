@@ -107,17 +107,19 @@ Improves safety during emergencies.
 
 ## References
 
-* [VIAssist: Adapting Multi-modal Large Language
-Models for Users with Visual Impairments](https://arxiv.org/pdf/2404.02508v1). ArXiv.org. 
-* [LLaVA: Large Language and Vision Assistant](https://llava-vl.github.io/). Github.com.
-* [Improved Baselines with Visual Instruction Tuning](https://arxiv.org/pdf/2310.03744). ArXiv.org.
-* [MLC LLM: Universal LLM Deployment Engine With ML Compilation](https://llm.mlc.ai/). MLC.ai.
-* [Enabling Self-Practice of Digital Audio–Tactile Maps for Visually Impaired People by Large Language Models](https://www.mdpi.com/2079-9292/13/12/2395). Electronics 2024, 13(12), 2395.
+
 * [ChitChatGuide: Conversational Interaction Using Large
 Language Models for Assisting People with Visual
 Impairments to Explore a Shopping Mall](https://dl.acm.org/doi/pdf/10.1145/3676492). ACM.org.
+* [Enabling Self-Practice of Digital Audio–Tactile Maps for Visually Impaired People by Large Language Models](https://www.mdpi.com/2079-9292/13/12/2395). Electronics 2024, 13(12), 2395.
+* [Improved Baselines with Visual Instruction Tuning](https://arxiv.org/pdf/2310.03744). ArXiv.org.
+* [LLaVA: Large Language and Vision Assistant](https://llava-vl.github.io/). Github.com.
+* [MLC LLM: Universal LLM Deployment Engine With ML Compilation](https://llm.mlc.ai/). MLC.ai.
+* [VIAssist: Adapting Multi-modal Large Language
+Models for Users with Visual Impairments](https://arxiv.org/pdf/2404.02508v1). ArXiv.org. 
 * [VIALM: A Survey and Benchmark of
 Visually Impaired Assistance with Large Models](https://www.alphaxiv.org/abs/2402.01735). alphaXiv.org.
+* [WalkVLM: Aid Visually Impaired People Walking by Vision Language Model](https://arxiv.org/pdf/2412.20903). ArXiv.org.
 
 
 ***
