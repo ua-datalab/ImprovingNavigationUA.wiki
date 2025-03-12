@@ -16,6 +16,9 @@ The UArizona campus combines historic and modern facilities. We're creating tool
 
 This initiative creates inclusive navigation tools for the UArizona campus, improving accessibility and safety for all community members.
 
+***
+
+[**University of Arizona Campus Map**](https://map.arizona.edu/)
 
 ***
 
