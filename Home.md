@@ -120,13 +120,14 @@ Models for Users with Visual Impairments](https://arxiv.org/pdf/2404.02508v1). A
 * [VIALM: A Survey and Benchmark of
 Visually Impaired Assistance with Large Models](https://www.alphaxiv.org/abs/2402.01735). alphaXiv.org.
 * [WalkVLM: Aid Visually Impaired People Walking by Vision Language Model](https://arxiv.org/pdf/2412.20903). ArXiv.org.
+* [YOLOE: Real-Time Seeing Anything](https://arxiv.org/pdf/2503.07465). ArXiv.org.
 
 
 ***
 
 Created: 02/24/2025 Carlos Lizárraga.
 
-Updated: 03/05/2025 Carlos Lizárraga.
+Updated: 03/11/2025 Carlos Lizárraga.
 
 [DataLab](https://www.datascience.arizona.edu/education/uarizona-data-lab), Data Science Institute,
 University of Arizona. 
