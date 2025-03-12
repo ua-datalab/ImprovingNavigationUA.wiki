@@ -18,7 +18,7 @@ This initiative creates inclusive navigation tools for the UArizona campus, impr
 
 ***
 
-[ :busstop: :bicyclist: :walking: :oncoming_automobile: :tram: **University of Arizona Campus Map :school: **](https://map.arizona.edu/)
+[ :busstop: :bicyclist: :walking: :oncoming_automobile: :tram: **University of Arizona Campus Map** :school: ](https://map.arizona.edu/)
 
 ***
 
