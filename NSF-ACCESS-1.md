@@ -1,0 +1,44 @@
+## Getting Started with ACCESS and Jetstream2
+
+### Phase 1: Account Creation and Initial Orientation (1-2 Weeks)
+
+#### ACCESS Account Creation:
+
+**Activity:** Students will create their ACCESS accounts.
+
+**Resource:** ACCESS website: https://access-ci.org/
+
+Specifically, the account creation page: [https://access-ci.org/account-creation/](https://www.google.com/search?q=https://access-ci.org/account-creation/), using your institutional email addresses.
+
+### "Projects" within ACCESS and how they relate to resource allocation.
+
+#### Introduction to ACCESS Resources:
+
+**Activity:** Students will explore the ACCESS resource catalog. They have a collection of [YouTube videos](https://youtu.be/PzvN6BmtbzA?si=QuaCaUwJn0o1mA-y) 
+
+**Resource:** ACCESS Resource Catalog: [https://access-ci.org/available-resources/](https://www.google.com/search?q=https://access-ci.org/available-resources/).
+
+Pay particular attention to Jetstream2, as it will be their primary focus initially.
+
+Explore the differences between the different resource types, such as cloud, supercomputers, and data resources.
+
+### Jetstream2 Basics:
+Activity: Students will review the Jetstream2 documentation.
+Resource:
+Jetstream2 Documentation: [https://jetstream-cloud.org/jetstream2/](https://www.google.com/search?q=https://jetstream-cloud.org/jetstream2/)
+Focus on the "Getting Started" section, including:
+Understanding virtual machines (VMs).
+Choosing an appropriate operating system (OS) image.
+Connecting to their VM via SSH.
+Understanding the concept of cloud computing and how it differs from traditional HPC.
+Basic Linux/Unix Command-Line Introduction:
+Activity: Students will practice basic Linux commands.
+Resource:
+Provide links to online tutorials (e.g., "Linux Command Line Basics" from various online education platforms).
+Emphasize essential commands: ls, cd, mkdir, rm, cp, mv, ssh, scp.
+Encourage them to practice these commands on their local machines or within a basic VM.
+Secure Shell (SSH) and File Transfer (SCP/SFTP):
+Activity: Students will configure SSH keys and practice file transfer.
+Resource:
+Jetstream2 documentation on SSH key management.
+Tutorials on using scp and sftp for file transfer.
