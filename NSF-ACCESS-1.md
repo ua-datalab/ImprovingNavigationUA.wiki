@@ -39,12 +39,12 @@ Focus on the "Getting Started" section, including:
 
 #### 4. Basic Linux/Unix Command-Line Introduction:
 
-**Activity:** Students will practice basic Linux commands.
+**Activity:** Students will practice basic Linux Commands.
 
 **Resource:**
-* Provide links to online tutorials (e.g., "Linux Command Line Basics" from various online education platforms).
-* Emphasize essential commands: `ls`, `cd`, `mkdir`, `rm`, `cp`, `mv`, `ssh`, `scp`.
-* Encourage them to practice these commands on their local machines or within a basic VM.
+* Links to online tutorials (e.g., ["Linux Command Line Basics"](https://github.com/clizarraga-UAD7/Workshops/wiki/The-Command-Line-Interface-Shell)).
+* Experience essential commands: `ls`, `cd`, `mkdir`, `rm`, `cp`, `mv`, `ssh`, `scp`.
+* Practice these commands on their local machines or within a basic VM.
 
 #### 5. Secure Shell (SSH) and File Transfer (SCP/SFTP):
 
@@ -53,3 +53,15 @@ Focus on the "Getting Started" section, including:
 **Resource:**
 * Jetstream2 documentation on SSH key management.
 * Tutorials on using `scp` and `sftp` for file transfer.
+
+***
+
+Created: 03/17/2025. (C. Lizarraga); 
+Updated: 03/17/2025. (C. Lizarraga)
+
+
+<img src="https://mirrors.creativecommons.org/presskit/buttons/88x31/png/by-nc-sa.png" width="128">  [CC BY-NC-SA](https://creativecommons.org/licenses/by-nc-sa/4.0/)
+
+
+[<img src="https://datascience.arizona.edu/sites/default/files/Data%20Science%20Institute_Webheader%20%281%29.svg" width="256">](https://datascience.arizona.edu)
+
