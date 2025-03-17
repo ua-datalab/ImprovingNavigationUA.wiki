@@ -43,7 +43,7 @@ Focus on the "Getting Started" section, including:
 
 **Resource:**
 * Provide links to online tutorials (e.g., "Linux Command Line Basics" from various online education platforms).
-* Emphasize essential commands: ls, cd, mkdir, rm, cp, mv, ssh, scp.
+* Emphasize essential commands: `ls`, `cd`, `mkdir`, `rm`, `cp`, `mv`, `ssh`, `scp`.
 * Encourage them to practice these commands on their local machines or within a basic VM.
 
 #### 5. Secure Shell (SSH) and File Transfer (SCP/SFTP):
@@ -52,4 +52,4 @@ Focus on the "Getting Started" section, including:
 
 **Resource:**
 * Jetstream2 documentation on SSH key management.
-* Tutorials on using scp and sftp for file transfer.
+* Tutorials on using `scp` and `sftp` for file transfer.
