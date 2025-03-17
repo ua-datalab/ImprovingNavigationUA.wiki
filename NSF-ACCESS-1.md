@@ -14,6 +14,7 @@
     * Familiarize yourself with the concept of "Projects" within ACCESS.
 2.  **Explore ACCESS Resources:**
     * Visit the ACCESS Resource Catalog: [https://access-ci.org/available-resources/](https://www.google.com/search?q=https://access-ci.org/available-resources/)
+    * You can review some [YouTube videos](https://youtu.be/PzvN6BmtbzA?si=QuaCaUwJn0o1mA-y) from ACCESS.
     * Pay close attention to Jetstream2.
     * Understand the differences between cloud, supercomputing, and data resources.
 3.  **Learn Jetstream2 Basics:**
