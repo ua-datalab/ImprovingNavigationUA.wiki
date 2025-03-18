@@ -120,6 +120,8 @@ Impairments to Explore a Shopping Mall](https://dl.acm.org/doi/pdf/10.1145/36764
 * [Improved Baselines with Visual Instruction Tuning](https://arxiv.org/pdf/2310.03744). ArXiv.org.
 * [LLaVA: Large Language and Vision Assistant](https://llava-vl.github.io/). Github.com.
 * [MLC LLM: Universal LLM Deployment Engine With ML Compilation](https://llm.mlc.ai/). MLC.ai.
+* [OpenStreetMap Indoor Mapping](https://wiki.openstreetmap.org/wiki/Indoor_Mapping) 
+* [OpenStreetMap Simple Indoor Tagging](https://wiki.openstreetmap.org/wiki/Simple_Indoor_Tagging)
 * [pgRouting](https://docs.pgrouting.org/3.7/en/index.html). 
 * [pgRouting Gallery](https://github.com/pgRouting/pgrouting/wiki/Gallery)
 * [VIAssist: Adapting Multi-modal Large Language
@@ -128,7 +130,6 @@ Models for Users with Visual Impairments](https://arxiv.org/pdf/2404.02508v1). A
 Visually Impaired Assistance with Large Models](https://www.alphaxiv.org/abs/2402.01735). alphaXiv.org.
 * [WalkVLM: Aid Visually Impaired People Walking by Vision Language Model](https://arxiv.org/pdf/2412.20903). ArXiv.org.
 * [YOLOE: Real-Time Seeing Anything](https://arxiv.org/pdf/2503.07465). ArXiv.org.
-
 
 ***
 
