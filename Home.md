@@ -18,7 +18,9 @@ This initiative creates inclusive navigation tools for the UArizona campus, impr
 
 ***
 
-[ :busstop: :bicyclist: :walking: :oncoming_automobile: :tram: **University of Arizona Campus Map** :school: ](https://map.arizona.edu/)
+:round_pushpin: [ :busstop: :bicyclist: :walking: :oncoming_automobile: :tram: **University of Arizona Campus Map** :school](https://map.arizona.edu/)
+
+:round_pushpin: [**University of Arizona Interactive Floor Plans Map**](https://interactivefloorplans.arizona.edu/)
 
 ***
 
@@ -119,6 +121,7 @@ Impairments to Explore a Shopping Mall](https://dl.acm.org/doi/pdf/10.1145/36764
 * [LLaVA: Large Language and Vision Assistant](https://llava-vl.github.io/). Github.com.
 * [MLC LLM: Universal LLM Deployment Engine With ML Compilation](https://llm.mlc.ai/). MLC.ai.
 * [pgRouting](https://docs.pgrouting.org/3.7/en/index.html). 
+* [pgRouting Gallery].(https://github.com/pgRouting/pgrouting/wiki/Gallery)
 * [VIAssist: Adapting Multi-modal Large Language
 Models for Users with Visual Impairments](https://arxiv.org/pdf/2404.02508v1). ArXiv.org. 
 * [VIALM: A Survey and Benchmark of
@@ -131,7 +134,7 @@ Visually Impaired Assistance with Large Models](https://www.alphaxiv.org/abs/240
 
 Created: 02/24/2025 Carlos Lizárraga.
 
-Updated: 03/11/2025 Carlos Lizárraga.
+Updated: 03/18/2025 Carlos Lizárraga.
 
 [DataLab](https://www.datascience.arizona.edu/education/uarizona-data-lab), Data Science Institute,
 University of Arizona. 
