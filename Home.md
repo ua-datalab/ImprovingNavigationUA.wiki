@@ -18,9 +18,11 @@ This initiative creates inclusive navigation tools for the UArizona campus, impr
 
 ***
 
-:round_pushpin: [ :busstop: :bicyclist: :walking: :oncoming_automobile: :tram: **University of Arizona Campus Map** ](https://map.arizona.edu/)
+## University of Arizona Maps
 
-:round_pushpin: [:school: :office:  **University of Arizona Interactive Floor Plans Map**](https://interactivefloorplans.arizona.edu/)
+:round_pushpin: [ :busstop: :bicyclist: :walking: :oncoming_automobile: :tram: **Campus Map** ](https://map.arizona.edu/)
+
+:round_pushpin: [:school: :office:  **Interactive Floor Plans Map**](https://interactivefloorplans.arizona.edu/)
 
 ***
 
