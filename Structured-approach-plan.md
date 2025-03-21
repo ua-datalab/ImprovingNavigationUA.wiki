@@ -5,6 +5,31 @@
 
 Here's a structured approach to the U of A Navigation & Accessibility capstone project:
 
+1. Custom Web app that inserts Java script button on an open street map or Google map of campus
+1. It takes the location of where you are and makes the map contextual to your position
+1. You can take a few photos around you and it can try and identify the building. The data can be trained with local campus photos or use Google https://stackoverflow.com/questions/7253268/google-maps-street-view-static-image and validate which building you are at/near (to avoid GPS issues)
+1. Ask the person where they want to go from a list of campus buildings, or if it is not on campus, it can get names from the map image and present them with options
+1. It then calculates the distance and prepares a route using Google and also validates it with `pgroute` if feasible
+1. Check the status of street/sidewalk from https://sidewalk-chicago.cs.washington.edu/api or something along the lines and gives them assessment of what the situation will be i.e. broken sidewalk near building BSRL south entrance.
+1. They can hand over the actual navigation to the google app
+Stack OverflowStack Overflow
+[Google Maps - Street View Static Image](https://stackoverflow.com/questions/7253268/google-maps-street-view-static-image)
+Is there a way to insert an address into a link and have it bring up the street view?
+For instance:
+<img src="http://maps.google.com/?q=ADDRESSHERE&view=streetview" />
+
+<!--
+This gives Multimodal LLM exposure and validation of results/API calls to systems. They can also think of agents i.e. look up classroom schedules and estimate traffic, campus events calendar on the mall, weather
+We give them a clear scenario of campus i.e. you are at the student union and need to go to Gould Simpson or something of that sort. They can take additional photos etc to improve the detection
+-->
+
+
+
+
+<!-- 
+
+HOLD This
+
 ### 1. **Accessible Mobile Navigation**
 - **Framework Selection**: Use React Native/Flutter for cross-platform development with accessibility-first design.
 - **Key Features**:
@@ -16,11 +41,11 @@ Here's a structured approach to the U of A Navigation & Accessibility capstone p
 - **Data Pipeline**:
   ```mermaid
   graph LR
-    A[CAD/GIS Data] --> B(Data Cleaning)
-    B --> C[PostGIS Import]
-    C --> D[Topology Creation]
-    D --> E[Cost Analysis]
-    E --> F[Validation]
+    A[CAD/GIS Data] - - > B(Data Cleaning)
+    B - - > C[PostGIS Import]
+    C - - > D[Topology Creation]
+    D - - > E[Cost Analysis]
+    E - - > F[Validation]
   ```
 - **Critical Layers**:
   | Layer Type | Attributes Required |
@@ -74,6 +99,7 @@ Here's a structured approach to the U of A Navigation & Accessibility capstone p
 - **Spatial Analysis**: PostGIS 3.3+, QGIS
 - **Accessibility**: axe-core (for UI), react-native-accessibility
 - **Testing**: Wheelchair simulator tools, screen reader emulators
+-->
 
 ***
 
