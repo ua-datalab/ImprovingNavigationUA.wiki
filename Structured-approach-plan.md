@@ -12,12 +12,16 @@ Here's a structured approach to the U of A Navigation & Accessibility capstone p
 1. It then calculates the distance and prepares a route using Google and also validates it with `pgroute` if feasible
 1. Check the status of street/sidewalk from https://sidewalk-chicago.cs.washington.edu/api or something along the lines and gives them assessment of what the situation will be i.e. broken sidewalk near building BSRL south entrance.
 1. They can hand over the actual navigation to the google app
-Stack OverflowStack Overflow
-[Google Maps - Street View Static Image](https://stackoverflow.com/questions/7253268/google-maps-street-view-static-image)
-Is there a way to insert an address into a link and have it bring up the street view?
-For instance:
-<img src="http://maps.google.com/?q=ADDRESSHERE&view=streetview" />
 
+**Stack OverflowStack Overflow** 
+[Google Maps - Street View Static Image](https://stackoverflow.com/questions/7253268/google-maps-street-view-static-image)
+
+Is there a way to insert an address into a link and have it bring up the street view?
+
+For instance:
+`
+<img src="http://maps.google.com/?q=ADDRESSHERE&view=streetview" />
+`
 <!--
 This gives Multimodal LLM exposure and validation of results/API calls to systems. They can also think of agents i.e. look up classroom schedules and estimate traffic, campus events calendar on the mall, weather
 We give them a clear scenario of campus i.e. you are at the student union and need to go to Gould Simpson or something of that sort. They can take additional photos etc to improve the detection
