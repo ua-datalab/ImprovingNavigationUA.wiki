@@ -126,7 +126,7 @@ Impairments to Explore a Shopping Mall](https://dl.acm.org/doi/pdf/10.1145/36764
 * [OpenStreetMap Simple Indoor Tagging](https://wiki.openstreetmap.org/wiki/Simple_Indoor_Tagging)
 * [pgRouting](https://docs.pgrouting.org/3.7/en/index.html). 
 * [pgRouting Gallery](https://github.com/pgRouting/pgrouting/wiki/Gallery)
-* [Project SideWalk](https://sidewalk-chicago.cs.washington.edu/)
+* [Project SideWalk](https://sidewalk-chicago.cs.washington.edu/) | [Github repo](https://github.com/ProjectSidewalk/SidewalkWebpage)
 * [VIAssist: Adapting Multi-modal Large Language
 Models for Users with Visual Impairments](https://arxiv.org/pdf/2404.02508v1). ArXiv.org. 
 * [VIALM: A Survey and Benchmark of
