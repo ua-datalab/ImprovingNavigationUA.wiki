@@ -22,11 +22,13 @@ This initiative creates inclusive navigation tools for the UArizona campus, impr
 
 :round_pushpin: [ :busstop: :bicyclist: :walking: :oncoming_automobile: :tram: **Campus Map** ](https://map.arizona.edu/)
 
+:round_pushpin: [ :busstop: :bicyclist: **U of A Campus 360**](https://maps.arizona.edu/campus360/)
+
 :round_pushpin: [:school: :office:  **Interactive Floor Plans Map**](https://interactivefloorplans.arizona.edu/)
 
 :round_pushpin: [:school: :office:  **U of A Room Finder**](https://roomfinder.arizona.edu/)
 
-:roun_pushpin: [ **U of A Campus 360**](https://maps.arizona.edu/campus360/)
+
 
 ***
 
