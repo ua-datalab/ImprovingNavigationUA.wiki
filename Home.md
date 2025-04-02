@@ -22,11 +22,11 @@ This initiative creates inclusive navigation tools for the UArizona campus, impr
 
 :round_pushpin: [ :busstop: :bicyclist: :walking: :oncoming_automobile: :tram: **Campus Map** ](https://map.arizona.edu/)
 
-:round_pushpin: [ :busstop: :bicyclist: **U of A Campus 360**](https://maps.arizona.edu/campus360/)
+:round_pushpin: [ :busstop: :bicyclist: :walking: :oncoming_automobile: :tram:  **Campus 360**](https://maps.arizona.edu/campus360/)
 
 :round_pushpin: [:school: :office:  **Interactive Floor Plans Map**](https://interactivefloorplans.arizona.edu/)
 
-:round_pushpin: [:school: :office:  **U of A Room Finder**](https://roomfinder.arizona.edu/)
+:round_pushpin: [:school: :office:  **U of A Room Finder**](https://roomfinder.arizona.edu/) | ([Developer Guide](https://roomfinder.arizona.edu/developer))
 
 
 
@@ -144,7 +144,7 @@ Visually Impaired Assistance with Large Models](https://www.alphaxiv.org/abs/240
 
 Created: 02/24/2025 Carlos Lizárraga.
 
-Updated: 03/18/2025 Carlos Lizárraga.
+Updated: 04/02/2025 Carlos Lizárraga.
 
 [DataLab](https://www.datascience.arizona.edu/education/uarizona-data-lab), Data Science Institute,
 University of Arizona. 
